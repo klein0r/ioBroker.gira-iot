@@ -4,8 +4,12 @@
 
 ## API Documentation (dev)
 
-- [Gira IoT REST API Documentation - EN](https://partner.gira.de/data3/Gira_IoT_REST_API_v2_EN.pdf)
-- [Gira IoT REST API Dokumentation - DE](https://partner.gira.de/data3/Gira_IoT_REST_API_v2_DE.pdf)
+- [Gira IoT REST API v2 Documentation - EN](https://partner.gira.de/data3/Gira_IoT_REST_API_v2_EN.pdf)
+- [Gira IoT REST API v2 Dokumentation - DE](https://partner.gira.de/data3/Gira_IoT_REST_API_v2_DE.pdf)
+- [Gira IoT REST API v3 Documentation - EN](https://partner.gira.de/data3/Gira_IoT_REST_API_v3_EN.pdf)
+- [Gira IoT REST API v3 Dokumentation - DE](https://partner.gira.de/data3/Gira_IoT_REST_API_v3_DE.pdf)
+
+The adapter uses API v2 (Gira HomeServer does not support v3).
 
 ## Channel types
 
