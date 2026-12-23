@@ -57,7 +57,7 @@ class GiraIot extends utils.Adapter {
         await this.setStateChangedAsync('info.callbacksRegistered', { val: false, ack: true });
 
         this.giraApiClient = axios.create({
-            baseURL: `https://${this.config.serverIp}:${this.config.serverPort}/api`,
+            baseURL: `https://${this.config.serverIp}:${this.config.serverPort}/api/v2`,
             timeout: 1000,
             responseType: 'json',
             responseEncoding: 'utf8',
@@ -79,7 +79,7 @@ class GiraIot extends utils.Adapter {
 
         try {
             if (this.giraApiClient) {
-                const deviceInfoResponse = await this.giraApiClient.get('/v2/');
+                const deviceInfoResponse = await this.giraApiClient.get('/');
                 this.log.debug(
                     `deviceInfoResponse ${deviceInfoResponse.status}: ${JSON.stringify(deviceInfoResponse.data)}`,
                 );

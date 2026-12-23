@@ -45,6 +45,13 @@ iobroker add gira-iot
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+* (@klein0r) Added missing channel types (e.g. Switch2, Trigger2, Blind2, DimmerRGBW2, Hue.Light, KNX.WeatherInformation, Onvif.Camera)
+* (@klein0r) Added channel types of Gira One and corrected data types of remote access
+* (@klein0r) Fixed channel type for temperature values
+* (@klein0r) Use API v2 for all requests
+
 ### 0.7.1 (2026-12-23)
 
 * (@klein0r) Updated dependencies
