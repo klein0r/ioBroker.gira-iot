@@ -4,7 +4,7 @@
 
 ## Compatible devices
 
-- Gira X1
+- Gira X1 (firmware >=2.4, channel types verified against 4.2.354)
 - Gira Homeserver (recommended firmware >=4.12)
 - Gira One Server
 
