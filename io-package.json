@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "gira-iot",
-    "version": "0.7.1",
+    "version": "0.8.0",
     "news": {
+      "0.8.0": {
+        "en": "Added missing channel types (e.g. Switch2, Trigger2, Blind2, DimmerRGBW2, Hue.Light, KNX.WeatherInformation, Onvif.Camera)\nAdded channel types of Gira One and corrected data types of remote access\nFixed channel type for temperature values\nUse API v2 for all requests",
+        "de": "Fehlende Kanaltypen hinzugefügt (z. B. Switch2, Trigger2, Blind2, DimmerRGBW2, Hue.Light, KNX.WeatherInfo, Onvif.Camera)\nKanaltypen von Gira One hinzugefügt und Fernzugriff korrigiert\nFester Kanaltyp für Temperaturwerte\nNutze API v2 für alle Anfragen",
+        "ru": "Добавлены недостающие типы каналов (например, Switch2, Trigger2, Blind2, DimmerRGBW2, Hue.Light, KNX.Weather Information, Onvif.Camera)\nДобавлены типы каналов Gira One и скорректированы типы данных удаленного доступа\nФиксированный тип канала для значений температуры\nИспользуйте API v2 для всех запросов",
+        "pt": "Adição de tipos de canais ausentes (ex: Switch2, Trigger2, Blind2, DimmerRGBW2, Hue.Light, KNX.WeatherInformation, Onvif.Camera)\nAdicionou canais do Gira One e corrigiu os dados de acesso remoto\nTipo de canal fixo para temperaturas\nUse a API v2 em todos os pedidos",
+        "nl": "Ontbrekende kanaaltypes toegevoegd (bijv. Switch2, Trigger2, Blind2, DimmerRGBW2, Hue.Light, KNX.WeatherInformation, Onvif.Camera)\nKanaaltypen van Gira One toegevoegd en gegevenstypen voor toegang op afstand gecorrigeerd\nVast kanaaltype voor temperatuurwaarden\nGebruik API v2 voor alle aanvragen",
+        "fr": "Ajout de types de chaînes manquants (Switch2, Trigger2, Blind2, DimmerRGBW2, Hue.Light, KNX.WeatherInformation, Onvif.Camera)\nAjout de types de chaînes pour Gira One et de données d'accès à distance corrigées\nType de canal fixe pour les valeurs de température\nUtiliser l'API v2 pour tout",
+        "it": "Aggiunti tipi di canali mancanti (ad es. Switch2, Trigger2, Blind2, DimmerRGBW2, Hue.Light, KNX.WeatherInformation, Onvif.Camera)\nAggiunti tipi di canali Gira One e dati di accesso remoto corretti\nTipo di canale fisso per la temperatura\nUsa API v2 per ogni richiesta",
+        "es": "Se han añadido los tipos de canales que faltan (p. ej., Switch2, Trigger2, DimmerRGBW2, Hue.Light, KNX.WeatherInformation, Onvif.Camera)\nSe agregaron tipos de canales de Gira One y se corrigieron los tipos de datos de acceso remoto\nTipo de canal fijo para valores de temperatura\nUse la API v2 en todos los pedidos",
+        "pl": "Dodano brakujące typy kanałów (np. Switch2, Trigger2, Blind2, DimmerRGBW2, Hue.Light, KNX.WeatherInformation, Onvif.Camera)\nDodano typy kanałów Gira One i poprawione typy danych dostępu zdalnego\nStały typ kanału dla wartości temperatury\nUżyj interfejsu API v2 dla wszystkich żądań",
+        "uk": "Додані відсутні типи каналів (наприклад, Switch2, Trigger2, Blind2, DimmerRGBW2, Hue.Light, KNX.Інформація про погоду, Onvif.Camera)\nДодані типи каналів Gira One та виправлені типи даних віддаленого доступу\nФіксований тип каналу для температурних значень\nВикористовуйте API v2 для всіх запитів",
+        "zh-cn": "添加了缺失的频道类型（例如 Switch2、Trigger2、Blind2、dimmerRGBW2、Hue.Light、knx.WeatherInformation、Onvif.Camera）\n添加了 Gira One 的频道类型并更正了远程访问的数据类型\n温度值的固定通道类型\n使用 API v2 处理所有请求"
+      },
       "0.7.1": {
         "en": "Updated dependencies",
         "de": "Neue Abhängigkeiten",
@@ -80,19 +93,6 @@
         "pl": "Url preview\nPoprawiona obsługa błędów",
         "uk": "Урл попередній перегляд в конфігурації екземпляра\nПоліпшення обробки помилок",
         "zh-cn": "审 编\n改进错误处理"
-      },
-      "0.2.1": {
-        "en": "Added Ukrainian language",
-        "de": "Ukrainische Sprache",
-        "ru": "Добавлен украинский язык",
-        "pt": "Adicionado idioma ucraniano",
-        "nl": "Voeg Oekraïense taal toe",
-        "fr": "Ajout de la langue ukrainienne",
-        "it": "Aggiunto lingua ucraina",
-        "es": "Idioma ucraniano añadido",
-        "pl": "Język ukraiński",
-        "uk": "Українська мова",
-        "zh-cn": "增加乌克兰语"
       }
     },
     "titleLang": {

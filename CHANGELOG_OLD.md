@@ -1,4 +1,9 @@
 # Older changes
+## 0.4.0 (2023-10-02)
+
+* (klein0r) Added types for remote access (not documented by Gira)
+* (klein0r) Added option for custom callback url (e.g. in Docker environments)
+
 ## 0.3.0 (2023-09-13)
 
 * (klein0r) Url preview in instance configuration
