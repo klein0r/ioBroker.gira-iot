@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "gira-iot",
-    "version": "0.7.0",
+    "version": "0.7.1",
     "news": {
+      "0.7.1": {
+        "en": "Updated dependencies",
+        "de": "Neue Abhängigkeiten",
+        "ru": "Обновленные зависимости",
+        "pt": "Dependências novas",
+        "nl": "Bijgewerkte afhankelijkheden",
+        "fr": "Dépendances mises à jour",
+        "it": "Dipendenze nuove",
+        "es": "Dependencias actualizadas",
+        "pl": "Zaktualizowane zależności",
+        "uk": "Оновлені залежності",
+        "zh-cn": "更新的依赖关系"
+      },
       "0.7.0": {
         "en": "Adapter requires node.js >= 22 now\nadmin 7.6.20 and js-controller 6.0.11 (or later) are required\nUpdated dependencies",
         "de": "Adapter benötigt node.js >= 22 jetzt\nadmin 7.6.20 und js-controller 6.0.11 (oder später) sind erforderlich\nAktualisierte Abhängigkeiten",
@@ -80,19 +93,6 @@
         "pl": "Język ukraiński",
         "uk": "Українська мова",
         "zh-cn": "增加乌克兰语"
-      },
-      "0.2.0": {
-        "en": "Dropped Admin 5 support\nAdded Ukrainian language",
-        "de": "Droped Admin 5 Unterstützung\nUkrainische Sprache",
-        "ru": "Dropped Admin 5 поддержка\nДобавлен украинский язык",
-        "pt": "Suporte de Admin 5 Dropped\nAdicionado idioma ucraniano",
-        "nl": "Vertaling:\nVoeg Oekraïense taal toe",
-        "fr": "Soutien Admin 5 abandonné\nAjout de la langue ukrainienne",
-        "it": "Supporto per admin goccia 5\nAggiunto lingua ucraina",
-        "es": "Soporte de Admin 5\nIdioma ucraniano añadido",
-        "pl": "Dropped Admin 5 (ang.)\nJęzyk ukraiński",
-        "uk": "Підтримка Dropped Admin 5\nУкраїнська мова",
-        "zh-cn": "D. 减少5个支助\n增加乌克兰语"
       }
     },
     "titleLang": {

@@ -1,4 +1,9 @@
 # Older changes
+## 0.3.0 (2023-09-13)
+
+* (klein0r) Url preview in instance configuration
+* (klein0r) Improved error handling
+
 ## 0.2.1 (2023-01-11)
 
 * (klein0r) Added Ukrainian language

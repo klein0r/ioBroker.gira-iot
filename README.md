@@ -45,7 +45,7 @@ iobroker add gira-iot
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.7.1 (2026-12-23)
 
 * (@klein0r) Updated dependencies
 
@@ -67,11 +67,6 @@ NodeJS >= 18.x and js-controller >= 5 is required
 
 * (klein0r) Added types for remote access (not documented by Gira)
 * (klein0r) Added option for custom callback url (e.g. in Docker environments)
-
-### 0.3.0 (2023-09-13)
-
-* (klein0r) Url preview in instance configuration
-* (klein0r) Improved error handling
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
