@@ -404,7 +404,9 @@ class GiraIot extends utils.Adapter {
                 );
                 await this.setStateChangedAsync(this.uidCache[uid], { val: newValue, ack: true, c: 'Value callback' });
             } else {
-                this.log.warn(`Received value event for invalid state with UID "${uid}": ${value}`);
+                this.log.warn(
+                    `Received value event for invalid state "${this.uidCache[uid]}" / UID "${uid}": ${value} (objType: ${stateObj?.type}, dpType: ${stateObj?.native?.type}, eventing: ${stateObj?.native?.eventing}, channelType: ${stateObj?.native?.parentChannelType})`,
+                );
             }
         } else {
             this.log.info(`Received value event for unknown state with UID "${uid}": ${value}`);
